@@ -1,3 +1,3 @@
 
 Here is the link to the SideStream API
-http://sidestream.elasticbeanstalk.com/api/
+http://nic4outdoors.azurewebsites.net/sidestream/api/
